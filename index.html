@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eva Zacharaki, PhD, HdR | Academic Profile</title>
+    <meta name="description" content="Academic Profile of Dr. Evangelia I. Zacharaki, Associate Professor at University of Patras specializing in AI, Computational Modeling, and Digital Twins.">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            gold: '#B45309',      /* High-contrast Accent (Amber-700) */
+                            goldlight: '#FEF3C7', /* Soft Accent Background */
+                            navy: '#1E3A8A',      /* Dark Blue Accent */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans selection:bg-amber-100 selection:text-amber-900">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md border-b border-slate-200 z-50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-xl font-bold tracking-wide text-slate-900 hover:text-brand-gold transition">
+                E. I. Zacharaki<span class="text-brand-gold">.</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-bold text-slate-700">
+				<a href="#about" class="hover:text-brand-gold transition">About</a>
+				<a href="#research" class="hover:text-brand-gold transition">Research</a>
+				<a href="#publications" class="hover:text-brand-gold transition">Publications</a>
+				<a href="#teaching" class="hover:text-brand-gold transition">Teaching</a>
+				<a href="#experience" class="hover:text-brand-gold transition">Timeline</a>
+				<a href="#contact" class="px-5 py-2.5 bg-slate-900 hover:bg-brand-gold text-white rounded-full font-semibold transition">Contact</a>
+			</div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative pt-32 pb-24 md:pt-48 md:pb-36 flex items-center overflow-hidden border-b border-slate-200 bg-white">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,#e0e7ff,transparent_50%)]"></div>
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center relative z-10">
+            
+            <!-- Left Info -->
+            <div class="md:col-span-8 space-y-6">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 bg-amber-50 border border-amber-200 rounded-full text-xs font-semibold tracking-wide text-brand-gold uppercase">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>Stanford's Top 2% Scientist</span>
+                </div>
+                <h1 class="text-3xl md:text-5xl font-serif font-bold leading-tight text-slate-900">
+                    Eva Zacharaki <br>
+                    <span class="text-2xl md:text-3xl font-sans font-light text-slate-600 block mt-2">PhD, HdR (Informatics)</span>
+                </h1>
+                <p class="text-lg text-slate-700 max-w-2xl leading-relaxed">
+                    Associate Professor in <a href="https://www.ceid.upatras.gr/en" target="_blank" rel="noopener" class="text-brand-gold font-semibold underline decoration-brand-gold/60 underline-offset-4 hover:text-slate-900 hover:decoration-slate-900 transition">Computer Engineering & Informatics at the University of Patras<span class="inline-block">&nbsp;<i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></span></a>. Specializing in 
+                    Artificial Intelligence, Computational Modeling, and Digital Twins  
+                    to advance predictive medicine, cardiac interventions, and healthcare ergonomics.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#research" class="px-6 py-3 bg-brand-gold text-white font-bold rounded-full hover:bg-slate-900 transition flex items-center shadow-sm">
+                        Explore My Research <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                    <a href="#publications" class="px-6 py-3 bg-white text-slate-800 font-bold rounded-full border border-slate-300 hover:bg-slate-100 transition shadow-sm">
+                        View Publications
+                    </a>
+                </div>
+                
+                <!-- Scholar Links -->
+                <div class="flex items-center space-x-6 text-slate-600 pt-6">
+                    <a href="https://orcid.org/0000-0001-8228-0437" target="_blank" rel="noopener" class="hover:text-brand-gold transition flex items-center text-sm font-medium">
+                        <i class="fa-brands fa-orcid mr-2 text-lg text-emerald-600"></i> ORCID
+                    </a>
+                    <a href="https://scholar.google.com/citations?user=your_id" target="_blank" rel="noopener" class="hover:text-brand-gold transition flex items-center text-sm font-medium">
+                        <i class="fa-brands fa-google-scholar mr-2 text-lg text-blue-600"></i> Google Scholar
+                    </a>
+                    <a href="mailto:ezachar@upatras.gr" class="hover:text-brand-gold transition flex items-center text-sm font-medium">
+                        <i class="fa-solid fa-envelope mr-2 text-lg text-slate-500"></i> Academic Email
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Image Container -->
+            <div class="md:col-span-4 flex justify-center">
+                <div class="relative w-72 h-72 md:w-80 md:h-80 rounded-2xl overflow-hidden border border-slate-200 bg-white group shadow-lg">
+                    <img src="images/evangelia_zacharaki.jpg" alt="Dr. Evangelia I. Zacharaki" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" onerror="this.style.display='none'">
+                    <div class="absolute inset-0 flex flex-col items-center justify-center text-slate-400 bg-slate-100 -z-10">
+                        <i class="fa-solid fa-user-tie text-6xl mb-3 text-slate-300"></i>
+                        <span class="text-xs uppercase font-semibold">Upload Photo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 2: INSTITUTIONAL GRID -->
+    <section class="py-12 bg-slate-100/60 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="text-center text-xs uppercase tracking-widest text-slate-500 font-semibold mb-8">Distinguished Academic & Corporate Affiliations</p>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 items-center">
+                				
+				<div class="bg-white border border-slate-200 rounded-2xl p-6 flex items-center justify-center shadow-sm hover:shadow-md hover:border-slate-300 hover:-translate-y-1 transition duration-300 group h-32">
+					<!-- Removed "grayscale" - kept a soft opacity that brightens on hover -->
+					<img src="images/logo_upatras.png" alt="University of Patras" class="h-16 w-auto max-w-full object-contain opacity-85 group-hover:opacity-100 transition duration-300">
+				</div>			
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 flex items-center justify-center shadow-sm hover:shadow-md hover:border-slate-300 hover:-translate-y-1 transition duration-300 group h-32">
+                    <img src="images/logo_penn.png" alt="University of Pennsylvania" class="h-16 w-auto max-w-full object-contain opacity-85 group-hover:opacity-100 transition duration-300">
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 flex items-center justify-center shadow-sm hover:shadow-md hover:border-slate-300 hover:-translate-y-1 transition duration-300 group h-32">
+                    <img src="images/logo_miami.png" alt="University of Miami" class="h-16 w-auto max-w-full object-contain opacity-85 group-hover:opacity-100 transition duration-300">
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 flex items-center justify-center shadow-sm hover:shadow-md hover:border-slate-300 hover:-translate-y-1 transition duration-300 group h-32">
+                    <img src="images/logo_centralesupelec.png" alt="CentraleSupélec" class="h-16 w-auto max-w-full object-contain opacity-85 group-hover:opacity-100 transition duration-300">
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 flex items-center justify-center shadow-sm hover:shadow-md hover:border-slate-300 hover:-translate-y-1 transition duration-300 group h-32">
+                    <img src="images/logo_inria.png" alt="Inria" class="h-16 w-auto max-w-full object-contain opacity-85 group-hover:opacity-100 transition duration-300">
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 flex items-center justify-center shadow-sm hover:shadow-md hover:border-slate-300 hover:-translate-y-1 transition duration-300 group h-32">
+                    <img src="images/logo_ntua.png" alt="NTUA" class="h-16 w-auto max-w-full object-contain opacity-85 group-hover:opacity-100 transition duration-300">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center border-b border-slate-200">
+        <div class="space-y-6">
+            <h2 class="text-xs uppercase tracking-widest font-semibold text-brand-gold">Academic Overview</h2>
+            <h3 class="text-3xl md:text-4xl font-serif font-bold text-slate-900">Bridging Computational Physics & Healthcare Intelligence</h3>
+            <p class="text-slate-700 leading-relaxed">
+                My career is dedicated to constructing intelligent mathematical mappings of biological phenomena. My research spans 
+                deformable medical image registration, biomechanical simulations, and the development of 
+                clinical decision support pipelines utilizing artificial intelligence.
+            </p>
+            <p class="text-slate-700 leading-relaxed">
+                As the founder of <span class="text-slate-900 font-semibold">EikonaMed E.E.</span> and Consultant for <span class="text-slate-900 font-semibold">ComKardia Inc (USA)</span>, I translate theoretical medical image-based biomarkers directly into clinically actionable surgical-planning dashboards.
+            </p>
+            <div class="grid grid-cols-2 gap-6 pt-4">
+                <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-sm">
+                    <span class="text-2xl font-bold text-slate-900 block">Stanford Top 2%</span>
+                    <span class="text-xs text-slate-500">AI & Image Processing Field (2021, 2023, & 1996-2023)</span>
+                </div>
+                <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-sm">
+                    <span class="text-2xl font-bold text-slate-900 block">Patents</span>
+                    <span class="text-xs text-slate-500">AI Coronary Intervention Optimization (US B2 & A1)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-8 space-y-6 relative shadow-sm">
+            <div class="absolute -top-4 -right-4 w-12 h-12 bg-amber-50 rounded-full flex items-center justify-center border border-amber-200 text-brand-gold shadow-sm">
+                <i class="fa-solid fa-graduation-cap text-lg"></i>
+            </div>
+            <h4 class="text-xl font-serif font-bold text-slate-900 mb-4">Education</h4>
+            
+            <div class="relative pl-6 border-l-2 border-slate-200 space-y-6 text-sm">
+                <div>
+                    <span class="text-xs text-brand-gold font-bold">2017</span>
+                    <h5 class="font-semibold text-slate-900">Habilitation à Diriger des Recherches (HdR)</h5>
+                    <p class="text-slate-600">Université Paris-Est, France</p>
+                    <p class="text-xs italic text-slate-500 mt-0.5">"Computational methods towards image-based biomarkers and beyond"</p>
+                </div>
+                <div>
+                    <span class="text-xs text-brand-gold font-bold">2004</span>
+                    <h5 class="font-semibold text-slate-900">PhD in Biomedical Technology</h5>
+                    <p class="text-slate-600">National Technical University of Athens (NTUA)</p>
+                    <p class="text-xs italic text-slate-500 mt-0.5">"Image registration algorithms and cancer radio-oncology tumor simulation"</p>
+                </div>
+                <div>
+                    <span class="text-xs text-brand-gold font-bold">1999</span>
+                    <h5 class="font-semibold text-slate-900">Diploma (M.Sc.) in Electrical & Computer Engineering</h5>
+                    <p class="text-slate-600">NTUA, Telecommunications Specialty</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESEARCH PORTFOLIO -->
+    <section id="research" class="py-24 bg-slate-100/60 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 space-y-12">
+            <div class="text-center space-y-4 max-w-3xl mx-auto">
+                <h2 class="text-xs uppercase tracking-widest font-semibold text-brand-gold">Research Ecosystem</h2>
+                <h3 class="text-3xl md:text-5xl font-serif font-bold text-slate-900">Digital Twins: Computational Modeling & AI Synergy</h3>
+                <p class="text-slate-600">Understanding the data and transforming physical bio-structures into actionable digital assets.</p>
+            </div>
+
+            <!-- Pillars Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- CARD 1: Cardiovascular Digital Twins -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:border-brand-gold hover:shadow-md transition duration-300 flex flex-col justify-between shadow-sm">
+                    <div class="p-6 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-red-600 text-xl">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900">Cardiovascular AI & Digital Twins</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Real-time coronary planning and plaque segmentation via UNet-based models, providing clinical decision support platforms for percutaneous coronary interventions (PCI).
+                        </p>
+                        <p class="text-xs text-slate-500 border-t border-slate-100 pt-3">
+                            Collaborative research with <a href="https://www.comkardia.com/" target="_blank" rel="noopener" class="text-brand-gold hover:underline font-semibold">Comkardia</a>
+                        </p>
+                    </div>
+                    <div class="px-6 pb-4 mt-1">
+                        <div class="aspect-video bg-slate-100 rounded-xl overflow-hidden border border-slate-200 relative group">
+                            <img src="images/comkardia_software.png" alt="ComKardia AI Interface" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-slate-900/80 opacity-100 group-hover:opacity-0 transition duration-300 flex flex-col items-center justify-center text-center p-2 text-white">
+                                <span class="text-xs font-semibold text-amber-300">ComKardia 3D/AI Platform</span>
+                                <span class="text-[10px] text-slate-300">Angiography/cFFR Optimization Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: Cancer Modeling & Radiomics -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:border-brand-gold hover:shadow-md transition duration-300 flex flex-col justify-between shadow-sm">
+                    <div class="p-6 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-600 text-xl">
+                            <i class="fa-solid fa-dna"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900">Cancer Modeling & Radiomics</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Deep learning-based image harmonization, segmentation, and radiomics analysis to characterize malignant tissue and predict cancer progression.
+                        </p>
+                        <p class="text-xs text-slate-500 border-t border-slate-100 pt-3">
+                            Collaborative research with <a href="https://umiamihealth.org/en/sylvester-comprehensive-cancer-center/research/labs/stoyanova-lab" target="_blank" rel="noopener" class="text-brand-gold hover:underline font-semibold">University of Miami</a>
+                        </p>
+                    </div>
+                    <div class="px-6 pb-4 mt-1">
+                        <div class="aspect-video bg-slate-100 rounded-xl overflow-hidden border border-slate-200 relative group">
+                            <img src="images/radiomics_pipeline.png" alt="Habitat Risk Score and Radiomics Pipeline" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-slate-900/80 opacity-100 group-hover:opacity-0 transition duration-300 flex flex-col items-center justify-center text-center p-2 text-white">
+                                <span class="text-xs font-semibold text-amber-300">Habitat Risk Score (HRS) Pipeline</span>
+                                <span class="text-[10px] text-slate-300">mpMRI Radiomics & Active Surveillance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: Holographic Security -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:border-brand-gold hover:shadow-md transition duration-300 flex flex-col justify-between shadow-sm">
+                    <div class="p-6 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 text-xl">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900">Holographic Physical Unclonable Functions</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Laser-fabricated microstructures as physical security tags (PUFs), validated via tSNE and deep learning authentication systems.
+                        </p>
+                        <p class="text-xs text-slate-500 border-t border-slate-100 pt-3">
+                            Collaborative research with <a href="https://www.matersci.upatras.gr/el/people/faculty/alexandropoulos" target="_blank" rel="noopener" class="text-brand-gold hover:underline font-semibold">Material Science Department</a>
+                        </p>
+                    </div>
+                    <div class="px-6 pb-4 mt-1">
+                        <div class="aspect-video bg-slate-100 rounded-xl overflow-hidden border border-slate-200 relative group">
+                            <img src="images/optical_puf.png" alt="Optical PUF laser" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-slate-900/80 opacity-100 group-hover:opacity-0 transition duration-300 flex flex-col items-center justify-center text-center p-2 text-white">
+                                <span class="text-xs font-semibold text-amber-300">Optical PUF Security Flow</span>
+                                <span class="text-[10px] text-slate-300">Laser-Silver microstructures signature</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- CARD 4: Musculoskeletal Biomechanics -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:border-brand-gold hover:shadow-md transition duration-300 flex flex-col justify-between shadow-sm">
+                    <div class="p-6 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 text-xl">
+                            <i class="fa-solid fa-person-walking"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900">Musculoskeletal Biomechanics</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Personalized knee geometry modeling using multi-atlas segmentation and volumetric mesh refinement, enabling patient-specific biomechanical analysis.
+                        </p>
+                        <p class="text-xs text-slate-500 border-t border-slate-100 pt-3">
+                            Collaborative research with <a href="https://vvr.ece.upatras.gr/" target="_blank" rel="noopener" class="text-brand-gold hover:underline font-semibold">VVR Group</a>
+                        </p>
+                    </div>                    
+                    <div class="px-6 pb-4 mt-1">
+                        <div class="aspect-video bg-slate-100 rounded-xl overflow-hidden border border-slate-200 relative group flex items-center justify-center p-2">
+                            <img src="images/oactive.png" alt="Knee finite element analysis" class="w-full h-full object-contain">
+                            <div class="absolute inset-0 bg-slate-900/80 opacity-100 group-hover:opacity-0 transition duration-300 flex flex-col items-center justify-center text-center p-2 text-white">
+                                <span class="text-xs font-semibold text-amber-300">Knee 3D Reconstruction</span>
+                                <span class="text-[10px] text-slate-300">MRI -> Volumetric Cartilage Mesh</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    
+                <!-- CARD 5: XR Interactive Simulation -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:border-brand-gold hover:shadow-md transition duration-300 flex flex-col justify-between shadow-sm">
+                    <div class="p-6 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 text-xl">
+                            <i class="fa-solid fa-vr-cardboard"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900">Interactive XR & Ergonomics</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            XRSISE framework for interactive virtual reality simulation and real-time biomechanical evaluation, optimizing human-centered safety.
+                        </p>
+                        <p class="text-xs text-slate-500 border-t border-slate-100 pt-3">
+                            Collaborative research with <a href="https://vvr.ece.upatras.gr/" target="_blank" rel="noopener" class="text-brand-gold hover:underline font-semibold">VVR Group</a>
+                        </p>
+                    </div>
+                    
+                    <div class="px-6 pb-4 mt-1">
+                        <a href="https://vvr.ece.upatras.gr/portfolio-items/xrsise-an-xr-training-system-for-interactive-simulation-and-ergonomics-assessment-lt-b-gt-lt-em-gt-frontiers-in-virtual-reality-lt-em-gt-lt-b-gt-lt-em-gt-2021-lt-em-gt/" 
+                           target="_blank" rel="noopener" class="group/link block">
+                            <div class="aspect-video bg-slate-100 rounded-xl overflow-hidden border border-slate-200 relative flex items-center justify-center p-2 group-hover/link:border-brand-gold transition">
+                                <img src="images/xrsise_simulation.png" alt="XRSISE Interactive Simulation" class="w-full h-full object-contain">
+                                <div class="absolute inset-0 bg-slate-900/80 opacity-100 group-hover/link:opacity-0 transition duration-300 flex flex-col items-center justify-center text-center p-2 text-white">
+                                    <span class="text-xs font-semibold text-amber-300 flex items-center gap-1">
+                                        XRSISE Project Page <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                    </span>
+                                    <span class="text-[10px] text-slate-300">Frontiers in Virtual Reality (2021)</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- PUBLICATIONS SECTION -->
+    <section id="publications" class="py-24 max-w-7xl mx-auto px-6 border-b border-slate-200">
+        <div class="space-y-8">
+            <div class="space-y-2">
+                <h2 class="text-xs uppercase tracking-widest font-semibold text-brand-gold">Publications & Intellectual Property</h2>
+                <h3 class="text-2xl md:text-3xl font-serif font-bold text-slate-900">Distinguished Scholarly Impact</h3>
+            </div>
+
+            <div class="grid md:grid-cols-12 gap-8 items-start pt-4">
+                
+                <!-- Left Sidebar Navigation -->
+                <div class="md:col-span-4 lg:col-span-3 flex flex-col space-y-3 bg-white p-3 border border-slate-200 rounded-2xl shadow-sm">
+                    <button onclick="switchTab('pub-tab')" id="pub-btn" class="w-full text-left px-5 py-4 bg-brand-gold text-white rounded-xl font-bold text-base flex items-center justify-between transition shadow-sm">
+                        <span class="flex items-center gap-3">
+                            <i class="fa-solid fa-book-bookmark text-lg"></i> Selected Papers
+                        </span>
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+
+                    <button onclick="switchTab('pat-tab')" id="pat-btn" class="w-full text-left px-5 py-4 text-slate-700 hover:bg-slate-100 rounded-xl font-bold text-base flex items-center justify-between transition">
+                        <span class="flex items-center gap-3">
+                            <i class="fa-solid fa-award text-lg text-brand-gold"></i> Patents & IP
+                        </span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                </div>
+
+                <!-- Right Content Panel -->
+                <div class="md:col-span-8 lg:col-span-9">
+                    
+                    <!-- Tab 1: Top Publications -->
+                    <div id="pub-tab" class="space-y-4">
+
+                        <!-- NEW: IJROBP 2026 -->
+                        <div class="p-5 bg-white border border-slate-200 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-slate-300 transition shadow-sm">
+                            <div class="space-y-1 max-w-3xl">
+                                <span class="text-xs font-bold text-brand-gold uppercase">Int. J. Radiation Oncology, Biology, Physics (2026)</span>
+                                <h4 class="text-base font-bold text-slate-900">Integration of Habitat Risk Score (HRS) in Radiotherapy for Prostate Cancer</h4>
+                                <p class="text-xs text-slate-600">E.I. Zacharaki, A. et al. (Vol. 124, No. 4, pp. 1096–1102)</p>
+                            </div>
+                            <a href="#" class="text-slate-400 hover:text-brand-gold transition self-start md:self-center"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
+                        </div>
+
+						<!-- IEEE TNSRE (2024) -->
+						<div class="p-5 bg-white border border-slate-200 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-slate-300 transition shadow-sm">
+							<div class="space-y-1 max-w-3xl">
+								<span class="text-xs font-bold text-brand-gold uppercase">IEEE Trans. Neural Syst. Rehabil. Eng. (2024)</span>
+								<h4 class="text-base font-bold text-slate-900">Multi-action Knee Contact Force Prediction by Domain Adaptation</h4>
+								<p class="text-xs text-slate-600">I. Loi, E.I. Zacharaki, K. Moustakas (Vol. 32, pp. 122–132)</p>
+							</div>
+							<a href="https://doi.org/10.1109/TNSRE.2023.3345006" target="_blank" rel="noopener" class="text-slate-400 hover:text-brand-gold transition self-start md:self-center">
+								<i class="fa-solid fa-arrow-up-right-from-square text-lg"></i>
+							</a>
+						</div>
+
+
+                        <!-- Nature Communications (2022) -->
+                        <div class="p-5 bg-white border border-slate-200 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-slate-300 transition shadow-sm">
+                            <div class="space-y-1 max-w-3xl">
+                                <span class="text-xs font-bold text-brand-gold uppercase">Nature Communications (2022)</span>
+                                <h4 class="text-base font-bold text-slate-900">Federated Learning Enables Big Data for Rare Cancer Boundary Detection</h4>
+                                <p class="text-xs text-slate-600">S. Pati, et al.</p>
+                            </div>
+                            <a href="https://doi.org/10.1038/s41467-022-33407-c" target="_blank" rel="noopener" class="text-slate-400 hover:text-brand-gold transition self-start md:self-center"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
+                        </div>
+
+                        <!-- Scientific Reports (2022) -->
+                        <div class="p-5 bg-white border border-slate-200 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-slate-300 transition shadow-sm">
+                            <div class="space-y-1 max-w-3xl">
+                                <span class="text-xs font-bold text-brand-gold uppercase">Scientific Reports - Nature (2022)</span>
+                                <h4 class="text-base font-bold text-slate-900">Holographic Intrinsic Physical Unclonable Functions</h4>
+                                <p class="text-xs text-slate-600">A. Anastasiou, E.I. Zacharaki, A. Tsakas, K. Moustakas, D. Alexandropoulos </p>
+                            </div>
+                            <a href="https://doi.org/10.1038/s41598-022-06830-w" target="_blank" rel="noopener" class="text-slate-400 hover:text-brand-gold transition self-start md:self-center"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
+                        </div>
+
+                        <!-- NEW: IEEE JBHI 2020 -->
+                        <div class="p-5 bg-white border border-slate-200 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-slate-300 transition shadow-sm">
+                            <div class="space-y-1 max-w-3xl">
+                                <span class="text-xs font-bold text-brand-gold uppercase">IEEE Journal of Biomedical and Health Informatics (2020)</span>
+                                <h4 class="text-base font-bold text-slate-900">FrailSafe: An ICT platform for unobtrusive sensing of multi-domain frailty for personalized interventions</h4>
+                                <p class="text-xs text-slate-600">E.I. Zacharaki, et al. (Vol. 24, No. 6, pp. 1557–1568)</p>
+                            </div>
+                            <a href="#" class="text-slate-400 hover:text-brand-gold transition self-start md:self-center"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
+                        </div>
+
+                        <!-- NEW: MedIA 2016 -->
+                        <div class="p-5 bg-white border border-slate-200 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-slate-300 transition shadow-sm">
+                            <div class="space-y-1 max-w-3xl">
+                                <span class="text-xs font-bold text-brand-gold uppercase">Medical Image Analysis (2016)</span>
+                                <h4 class="text-base font-bold text-slate-900">(Hyper)-Graphical Models in Biomedical Image Analysis</h4>
+                                <p class="text-xs text-slate-600">N. Paragios, E. Ferrante, B. Glocker, N. Komodakis, S. Parisot, E.I. Zacharaki (Vol. 33, pp. 102–106)</p>
+                            </div>
+                            <a href="#" class="text-slate-400 hover:text-brand-gold transition self-start md:self-center"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
+                        </div>
+
+                        <!-- MedIA 2014 -->
+                        <div class="p-5 bg-white border border-slate-200 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-slate-300 transition shadow-sm">
+                            <div class="space-y-1 max-w-3xl">
+                                <span class="text-xs font-bold text-brand-gold uppercase">Medical Image Analysis (2014)</span>
+                                <h4 class="text-base font-bold text-slate-900">Individualized Statistical Learning from Medical Image Databases</h4>
+                                <p class="text-xs text-slate-600">G. Erus, E.I. Zacharaki, C. Davatzikos</p>
+                            </div>
+                            <a href="#" class="text-slate-400 hover:text-brand-gold transition self-start md:self-center"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
+                        </div>
+
+                        <!-- NEW: NeuroImage 2009 -->
+                        <div class="p-5 bg-white border border-slate-200 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-slate-300 transition shadow-sm">
+                            <div class="space-y-1 max-w-3xl">
+                                <span class="text-xs font-bold text-brand-gold uppercase">NeuroImage (2009)</span>
+                                <h4 class="text-base font-bold text-slate-900">Non-diffeomorphic registration of brain tumor images by simulating tissue loss and tumor growth</h4>
+                                <p class="text-xs text-slate-600">E.I. Zacharaki, C.S. Hogea, D. Shen, G. Biros, C. Davatzikos (Vol. 46, No. 3, pp. 762–774)</p>
+                            </div>
+                            <a href="#" class="text-slate-400 hover:text-brand-gold transition self-start md:self-center"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
+                        </div>
+
+                    </div>
+
+                    <!-- Tab 2: Patents List -->
+                    <div id="pat-tab" class="space-y-4 hidden">
+                        <div class="p-5 bg-white border border-amber-300 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-amber-400 transition shadow-sm">
+                            <div class="space-y-1 max-w-3xl">
+                                <span class="text-xs font-bold text-brand-gold uppercase">US Patent Grant (9/9/2025)</span>
+                                <h4 class="text-base font-bold text-slate-900">Artificial Intelligence-Based Real-Time Planning and Optimization of Percutaneous Coronary Interventions</h4>
+                                <p class="text-xs text-slate-600"><strong class="text-slate-800">US-12408995-B2</strong> | Ioannis S. Chatzizisis, Evangelia I. Zacharaki, Kaiming Li, Praveen Ravichandran</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+	
+	
+	
+
+    <!-- TEACHING & SUPERVISION -->
+	<section id="teaching" class="py-24 bg-slate-100/60 border-b border-slate-200">
+		<div class="max-w-7xl mx-auto px-6 space-y-12">
+			<div class="text-center space-y-3 max-w-3xl mx-auto">
+				<h2 class="text-3xl md:text-5xl font-serif font-bold text-slate-900">Mentorship & Pedagogy</h2>
+				<p class="text-slate-600">Teaching advanced Machine Learning and Computer Vision while co-supervising research breakthroughs.</p>
+			</div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Courses Taught -->
+                <div class="space-y-6">
+                    <h4 class="text-xl font-bold text-slate-900 flex items-center"><i class="fa-solid fa-book-open mr-3 text-brand-gold"></i> Selected Courses</h4>
+                    <div class="space-y-4 text-sm">
+						<div class="p-4 bg-white border border-slate-200 rounded-xl shadow-sm">
+                            <h5 class="font-bold text-slate-900">Artificial Intelligence, Statistical methods in Machine Learning, Computational Intelligence, Big Data Management Systems, Computer Vision and Graphics</h5>
+                            <p class="text-xs text-slate-500">CEID Department, University of Patras</p>
+                        </div>
+                        <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-sm">
+                            <h5 class="font-bold text-slate-900">Digital Image Processing and Analysis</h5>
+                            <p class="text-xs text-slate-500">Master’s Program in Biomedical Engineering, University of Patras</p>
+                        </div>
+                        <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-sm">
+                            <h5 class="font-bold text-slate-900">Foundations of Machine Learning</h5>
+                            <p class="text-xs text-slate-500">Master’s Program in Data Sciences, CentraleSupélec (Paris-Saclay)</p>
+                        </div>
+                        
+                    </div>
+                </div>
+				
+
+                <!-- Ph.D. Candidates -->
+                <div class="space-y-6">
+                    <h4 class="text-xl font-bold text-slate-900 flex items-center"><i class="fa-solid fa-users-rectangle mr-3 text-brand-gold"></i> Ph.D. Co-Supervision Highlights</h4>
+                    <div class="space-y-4 text-sm">
+                        <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-sm">
+                            <h5 class="font-bold text-slate-900">Thomas Papastergiou</h5>
+                            <p class="text-xs text-slate-500">Knowledge mining from multi-dimensional streaming data using distributed computing (CEID)</p>
+                        </div>
+                        <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-sm">
+                            <h5 class="font-bold text-slate-900">Guillaume Chassagnon</h5>
+                            <p class="text-xs text-slate-500">AI-driven detection and characterization of chronic lung diseases (CentraleSupélec)</p>
+                        </div>
+                        <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-sm">
+                            <h5 class="font-bold text-slate-900">Evgenios Kornaropoulos</h5>
+                            <p class="text-xs text-slate-500">Deformable image registration for motion estimation in 4D medical imaging</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	
+	
+
+    <!-- TIMELINE SECTION -->
+    <section id="experience" class="py-16 max-w-5xl mx-auto px-6 border-b border-slate-200">
+        <div class="space-y-8">
+            <div class="text-center space-y-2">
+                <h2 class="text-xs uppercase tracking-widest font-semibold text-brand-gold">Chronological Career Path</h2>
+                <h3 class="text-2xl md:text-3xl font-serif font-bold text-slate-900">Academic & Professional Journey</h3>
+            </div>
+
+            <!-- Central Timeline Container -->
+            <div class="relative pl-6 md:pl-0 md:before:absolute md:before:left-1/2 md:before:top-2 md:before:bottom-2 md:before:-translate-x-1/2 md:before:w-0.5 md:before:bg-slate-300">
+                
+                <!-- STEP 1 -->
+                <div class="relative md:w-1/2 md:pr-8 md:mr-auto md:text-right z-10">
+                    <span class="absolute left-[-29px] md:left-auto md:right-[-9px] top-3 w-4 h-4 rounded-full bg-brand-gold border-4 border-slate-50 z-20"></span>
+                    <div class="p-4 bg-white border border-amber-300 rounded-xl space-y-1 hover:border-amber-400 transition shadow-sm">
+                        <div class="flex items-center justify-between md:flex-row-reverse">
+                            <span class="text-[11px] font-bold text-brand-gold uppercase tracking-wider">02/2026 – Present</span>
+                            <span class="w-5 h-5 rounded-full bg-amber-100 text-brand-gold font-bold text-[10px] flex items-center justify-center">1</span>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-900">Associate Professor</h4>
+                        <p class="text-xs text-slate-600">Dep. of Computer Engineering & Informatics (CEID), University of Patras</p>
+                    </div>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="relative md:w-1/2 md:pl-8 md:ml-auto md:-mt-10 pt-4 z-20">
+                    <span class="absolute left-[-29px] md:left-[-9px] top-7 w-4 h-4 rounded-full bg-slate-400 border-4 border-slate-50 z-30"></span>
+                    <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-1 hover:border-slate-300 transition shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <span class="text-[11px] font-semibold text-brand-gold uppercase tracking-wider">2024 – 2026</span>
+                            <span class="w-5 h-5 rounded-full bg-slate-100 text-slate-600 font-semibold text-[10px] flex items-center justify-center">2</span>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-900">Senior Research Associate & Consultant</h4>
+                        <p class="text-xs text-slate-600">EikonaMed E.E. (Founder) / ComKardia Inc (USA) / UPatras ECE</p>
+                    </div>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="relative md:w-1/2 md:pr-8 md:mr-auto md:text-right md:-mt-10 pt-4 z-30">
+                    <span class="absolute left-[-29px] md:left-auto md:right-[-9px] top-7 w-4 h-4 rounded-full bg-slate-400 border-4 border-slate-50 z-40"></span>
+                    <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-1 hover:border-slate-300 transition shadow-sm">
+                        <div class="flex items-center justify-between md:flex-row-reverse">
+                            <span class="text-[11px] font-semibold text-brand-gold uppercase tracking-wider">2022 – 2023</span>
+                            <span class="w-5 h-5 rounded-full bg-slate-100 text-slate-600 font-semibold text-[10px] flex items-center justify-center">3</span>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-900">Assistant Scientist</h4>
+                        <p class="text-xs text-slate-600">Dep. of Radiation Oncology, University of Miami, USA</p>
+                    </div>
+                </div>
+
+                <!-- STEP 4 -->
+                <div class="relative md:w-1/2 md:pl-8 md:ml-auto md:-mt-10 pt-4 z-40">
+                    <span class="absolute left-[-29px] md:left-[-9px] top-7 w-4 h-4 rounded-full bg-slate-400 border-4 border-slate-50 z-50"></span>
+                    <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-1 hover:border-slate-300 transition shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <span class="text-[11px] font-semibold text-brand-gold uppercase tracking-wider">2017 – 2022</span>
+                            <span class="w-5 h-5 rounded-full bg-slate-100 text-slate-600 font-semibold text-[10px] flex items-center justify-center">4</span>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-900">Senior Research Scientist</h4>
+                        <p class="text-xs text-slate-600">University of Patras (ECE)</p>
+                    </div>
+                </div>
+
+                <!-- STEP 5 -->
+                <div class="relative md:w-1/2 md:pr-8 md:mr-auto md:text-right md:-mt-10 pt-4 z-50">
+                    <span class="absolute left-[-29px] md:left-auto md:right-[-9px] top-7 w-4 h-4 rounded-full bg-slate-400 border-4 border-slate-50 z-50"></span>
+                    <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-1 hover:border-slate-300 transition shadow-sm">
+                        <div class="flex items-center justify-between md:flex-row-reverse">
+                            <span class="text-[11px] font-semibold text-brand-gold uppercase tracking-wider">2015 – 2017</span>
+                            <span class="w-5 h-5 rounded-full bg-slate-100 text-slate-600 font-semibold text-[10px] flex items-center justify-center">5</span>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-900">Senior Research Scientist & Lecturer</h4>
+                        <p class="text-xs text-slate-600">CentraleSupélec & GALEN INRIA, Paris-Saclay, France</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+	
+	
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-slate-100/60">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16">
+            <div class="space-y-6">
+                <h2 class="text-xs uppercase tracking-widest font-semibold text-brand-gold">Get In Touch</h2>
+                <h3 class="text-3xl md:text-4xl font-serif font-bold text-slate-900">Collaborate on Digital Health & AI</h3>
+                <p class="text-slate-600 leading-relaxed">
+                    I am open to doctoral program inquiries, international research consortia, and private-sector AI diagnostic software consultation. Reach out via email or visit my office at the University of Patras.
+                </p>
+                
+                <div class="space-y-4 pt-4 text-sm text-slate-700">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 bg-white border border-slate-200 rounded-lg flex items-center justify-center text-brand-gold text-lg shrink-0 shadow-sm">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-slate-900">Office Location</h5>
+                            <p class="text-slate-600">Office 2.A.7 (2nd floor), Department of Computer Engineering and Informatics, University of Patras, Greece</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 bg-white border border-slate-200 rounded-lg flex items-center justify-center text-brand-gold text-lg shrink-0 shadow-sm">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-slate-900">Email Communications</h5>
+                            <p class="text-slate-600">Primary: <a href="mailto:ezachar@upatras.gr" class="text-brand-gold font-semibold hover:underline">ezachar@upatras.gr</a></p>
+                            <p class="text-slate-600">ComKardia: <a href="mailto:eva.zacharaki@comkardia.com" class="text-brand-gold font-semibold hover:underline">eva.zacharaki@comkardia.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="p-8 bg-white border border-slate-200 rounded-2xl space-y-4 shadow-sm" action="#" onsubmit="event.preventDefault(); alert('Message feature placeholder.');">
+                <h4 class="text-lg font-bold text-slate-900 mb-2">Send a Message</h4>
+                <div class="grid grid-cols-2 gap-4">
+                    <input type="text" placeholder="First Name" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:border-brand-gold outline-none transition" required>
+                    <input type="text" placeholder="Last Name" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:border-brand-gold outline-none transition" required>
+                </div>
+                <input type="email" placeholder="Email Address" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:border-brand-gold outline-none transition" required>
+                <textarea rows="4" placeholder="Your Message or Collaboration Proposal..." class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:border-brand-gold outline-none transition" required></textarea>
+                <button type="submit" class="w-full py-3 bg-brand-gold text-white font-bold rounded-xl hover:bg-slate-900 transition shadow-sm">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-slate-200 py-12 text-sm text-slate-500">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <p>&copy; 2026 Evangelia I. Zacharaki. All rights reserved.</p>
+            <div class="flex items-center space-x-6 font-medium">
+                <a href="#about" class="hover:text-slate-900 transition">About</a>
+                <a href="#research" class="hover:text-slate-900 transition">Research</a>
+                <a href="#publications" class="hover:text-slate-900 transition">Publications</a>
+                <a href="https://orcid.org/0000-0001-8228-0437" target="_blank" rel="noopener" class="hover:text-brand-gold transition"><i class="fa-brands fa-orcid text-base"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Unified Tab Switching Script -->
+    <script>
+        function switchTab(tabId) {
+            const pubTab = document.getElementById('pub-tab');
+            const patTab = document.getElementById('pat-tab');
+            const pubBtn = document.getElementById('pub-btn');
+            const patBtn = document.getElementById('pat-btn');
+
+            const activeBtn = 'w-full text-left px-5 py-4 bg-brand-gold text-white rounded-xl font-bold text-base flex items-center justify-between transition shadow-sm';
+            const inactiveBtn = 'w-full text-left px-5 py-4 text-slate-700 hover:bg-slate-100 rounded-xl font-bold text-base flex items-center justify-between transition';
+
+            if (tabId === 'pub-tab') {
+                pubTab.classList.remove('hidden');
+                patTab.classList.add('hidden');
+                pubBtn.className = activeBtn;
+                patBtn.className = inactiveBtn;
+            } else {
+                patTab.classList.remove('hidden');
+                pubTab.classList.add('hidden');
+                patBtn.className = activeBtn;
+                pubBtn.className = inactiveBtn;
+            }
+        }
+    </script>
+</body>
+</html>
